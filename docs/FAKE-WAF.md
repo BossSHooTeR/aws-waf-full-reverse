@@ -120,14 +120,15 @@ Two rules for anything added here:
 
 ## Fixtures
 
-`source/` holds the captures the parser tests read: a block page, an inputs
-response and a verify response. They are synthesised with demo values, not
-scraped from a live site, so the repository carries no tokens, no host names and
-no vendor code.
+`source/` holds the two captures the tests read: a block page and a verify body.
+They are synthesised with demo values, not scraped from a live site, so the
+repository carries no tokens, no host names and no vendor code.
 
-`TestSampleInputsFixtures` and `TestCapturedVerifyFixture` read them directly, so
-a shape change in the parser shows up as a fixture failure rather than a
-production surprise.
+`TestParseGoku`, `TestParseCookieDomains` and `TestFindChallengeRef` read the
+page, and `TestCapturedVerifyFixture` reads the verify body. A shape change shows
+up as a fixture failure rather than a production surprise. The three `/inputs`
+variants are covered inline in `TestParseInputsVariants`, because they differ by
+two fields and do not earn a file each.
 
 ## Running just this file
 

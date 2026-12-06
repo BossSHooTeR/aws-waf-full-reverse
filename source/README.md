@@ -1,18 +1,15 @@
 # Reference inputs
 
-These files are fixtures, not configuration. They exist so the tests and anyone
-auditing a capture have the exact shapes in one place.
+Two files, both fixtures. They exist so the page shape and the verify shape live
+in one place, in the exact nesting a distribution returns, instead of being
+spread across string literals in tests.
 
 | file | what it is |
 | --- | --- |
 | `sample_page.html` | a protected page with `gokuProps`, `awsWafCookieDomainList` and a token-host `challenge.js` |
-| `sample_inputs_sha256.json` | a `/inputs` response for the SHA-256 variant |
-| `sample_inputs_scrypt.json` | a `/inputs` response for the HashcashScrypt variant |
-| `sample_inputs_bandwidth.json` | a `/inputs` response for the NetworkBandwidth variant |
 | `captured_verify.json` | a redacted `/verify` body showing the exact field names and nesting |
 
-The challenge input in these files is a demo value, not a live token. Every
-field name, type and nesting level matches what a real distribution returns.
+The challenge input in these files is a demo value, not a live token.
 
 > [!WARNING]
 >
@@ -30,5 +27,6 @@ field name, type and nesting level matches what a real distribution returns.
 > afterwards.
 
 `waf/discover_test.go` parses `sample_page.html` and asserts the key, the nonce,
-the context and the extracted challenge URL. If AWS changes the page shape, that
-test is the first thing that fails.
+the context and the extracted challenge URL. `waf/payload_test.go` reads
+`captured_verify.json` and proves the body still fits `verifyPayload`. If AWS
+changes either shape, one of those two tests is the first thing that fails.

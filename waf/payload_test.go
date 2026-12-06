@@ -262,34 +262,49 @@ func TestCapturedVerifyFixture(t *testing.T) {
 	}
 }
 
-func TestSampleInputsFixtures(t *testing.T) {
+func TestParseInputsVariants(t *testing.T) {
+	// The three shapes a distribution actually returns. Bandwidth carries no
+	// memory field, so Memory has to stay zero rather than pick up a default
+	// from somewhere else.
 	cases := []struct {
-		file string
+		name string
+		body string
 		kind powKind
 		diff int
+		mem  int
 	}{
-		{"sample_inputs_sha256.json", powSHA256, 8},
-		{"sample_inputs_scrypt.json", powScrypt, 6},
-		{"sample_inputs_bandwidth.json", powBandwidth, 1},
+		{
+			name: "sha256",
+			body: `{"challenge":{"input":"demo"},"challenge_type":"SHA256","difficulty":8,"memory":128}`,
+			kind: powSHA256, diff: 8, mem: 128,
+		},
+		{
+			name: "scrypt",
+			body: `{"challenge":{"input":"demo"},"challenge_type":"HashcashScrypt","difficulty":6,"memory":128}`,
+			kind: powScrypt, diff: 6, mem: 128,
+		},
+		{
+			name: "bandwidth",
+			body: `{"challenge":{"input":"demo"},"challenge_type":"NetworkBandwidth","difficulty":1}`,
+			kind: powBandwidth, diff: 1, mem: 0,
+		},
 	}
 	for _, c := range cases {
-		raw, err := os.ReadFile("../source/" + c.file)
-		if err != nil {
-			t.Fatalf("%s: %v", c.file, err)
-		}
-		in, input, spec, err := parseInputs(raw)
-		if err != nil {
-			t.Fatalf("%s: %v", c.file, err)
-		}
-		if input == "" {
-			t.Fatalf("%s: empty input token", c.file)
-		}
-		if spec.kind != c.kind {
-			t.Errorf("%s: kind = %d, want %d", c.file, spec.kind, c.kind)
-		}
-		if in.Difficulty != c.diff {
-			t.Errorf("%s: difficulty = %d, want %d", c.file, in.Difficulty, c.diff)
-		}
+		t.Run(c.name, func(t *testing.T) {
+			in, input, spec, err := parseInputs([]byte(c.body))
+			if err != nil {
+				t.Fatal(err)
+			}
+			if input != "demo" {
+				t.Fatalf("input = %q", input)
+			}
+			if spec.kind != c.kind {
+				t.Fatalf("kind = %v, want %v", spec.kind, c.kind)
+			}
+			if in.Difficulty != c.diff || in.Memory != c.mem {
+				t.Fatalf("difficulty/memory = %d/%d, want %d/%d", in.Difficulty, in.Memory, c.diff, c.mem)
+			}
+		})
 	}
 }
 

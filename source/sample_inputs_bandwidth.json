@@ -1,7 +1,0 @@
-{
-  "challenge": {
-    "input": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaGFsbGVuZ2VfaWQiOiJkZW1vIiwicm5kIjoiYThmM2MxIn0.demo"
-  },
-  "challenge_type": "NetworkBandwidth",
-  "difficulty": 1
-}
