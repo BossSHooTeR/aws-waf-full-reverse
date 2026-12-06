@@ -1,0 +1,25 @@
+{
+  "$comment": "Reference caller config. The server reads flags and environment only; this file is for scripts that batch a list of pages.",
+  "author": "@BosSHooTeR",
+  "authorUrl": "https://t.me/BosSHooTeR",
+  "channel": "https://t.me/MarocainsCracking",
+  "defaults": {
+    "profile": "windows-chrome",
+    "rounds": 2,
+    "timeout": "25s",
+    "proxy": ""
+  },
+  "targets": [
+    {
+      "name": "example",
+      "url": "https://example.com/login",
+      "domain": "example.com"
+    },
+    {
+      "name": "example-spa",
+      "url": "https://app.example.com/",
+      "challengeUrl": "https://abc123.eu-central-1.token.awswaf.com/abc123/def456/0123",
+      "profile": "mac-chrome"
+    }
+  ]
+}

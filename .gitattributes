@@ -1,0 +1,7 @@
+# Normalise everything to LF. Dockerfile line continuations and the Makefile
+# break on CRLF, and Windows checkouts should not rewrite them.
+* text=auto eol=lf
+
+# Language stats (github-linguist): this is a Go project.
+source/** linguist-vendored
+*.go linguist-language=Go

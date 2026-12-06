@@ -1,0 +1,46 @@
+name: ci
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache-dependency-path: go.sum
+      - name: gofmt
+        run: test -z "$(gofmt -l .)"
+      - name: vet
+        run: go vet ./...
+      - name: test
+        run: go test ./...
+      - name: race
+        run: go test -race ./...
+      - name: fuzz smoke
+        # Seeds plus a short fuzz window. The point is to catch a parser change
+        # that panics, not to find deep bugs in 30 seconds.
+        run: |
+          go test ./waf/ -run '^$' -fuzz FuzzOpen -fuzztime 20s
+          go test ./waf/ -run '^$' -fuzz FuzzParseInputs -fuzztime 10s
+          go test ./waf/ -run '^$' -fuzz FuzzParseGoku -fuzztime 10s
+      - name: bench
+        run: go test ./waf/ -run '^$' -bench . -benchtime 100x
+      - name: build
+        run: |
+          go build -trimpath -o /tmp/wafapi ./cmd/wafapi
+          go build -trimpath -o /tmp/wafcli ./cmd/wafcli
+
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t aws-waf-full-reverse:ci .

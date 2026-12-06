@@ -1,0 +1,53 @@
+name: Protocol drift
+description: AWS changed something and the pinned vectors are angry.
+title: "[protocol] "
+labels: ["protocol"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this when the envelope, the page shape, the metric table or a
+        challenge algorithm changed. A failing test name is the most useful
+        line you can paste.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part moved
+      options:
+        - page shape (gokuProps, challenge URL, cookie domains)
+        - inputs response
+        - signal or metric table
+        - AES envelope or CRC32
+        - proof of work
+        - verify body or response
+        - none of these, it is something new
+    validations:
+      required: true
+
+  - type: textarea
+    id: failing
+    attributes:
+      label: Failing test output
+      render: text
+    validations:
+      required: false
+
+  - type: textarea
+    id: observed
+    attributes:
+      label: What you observed instead
+      description: Field names, types, nesting. Redact tokens and hosts.
+      render: text
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: capture
+    attributes:
+      label: Attachments
+      options:
+        - label: I can attach a redacted capture of the affected leg.
+          required: false
+        - label: I checked docs/PROTOCOL.md first.
+          required: true

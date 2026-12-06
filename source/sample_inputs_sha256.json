@@ -1,0 +1,8 @@
+{
+  "challenge": {
+    "input": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaGFsbGVuZ2VfaWQiOiJkZW1vIiwicm5kIjoiYThmM2MxIn0.demo"
+  },
+  "challenge_type": "SHA256",
+  "difficulty": 8,
+  "memory": 128
+}

@@ -1,0 +1,29 @@
+# binaries
+/bin/
+/dist/
+/wafapi
+/wafcli
+*.exe
+*.test
+*.out
+*.prof
+
+# local config and secrets: never commit
+/config/config.json
+/config/.env
+/config/proxies*.txt
+.env
+*.local.json
+
+# captured material
+/evidence/
+*.har
+*.pcap
+*.token
+
+# editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.swp

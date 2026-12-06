@@ -1,0 +1,14 @@
+.git
+.github
+bin
+dist
+*.exe
+*.test
+*.out
+*.prof
+.env
+config/config.json
+config/.env
+evidence
+README.md
+docs
