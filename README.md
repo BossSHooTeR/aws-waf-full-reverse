@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/img/banner.svg" alt="aws-waf-full-reverse: the AWS WAF Bot Control challenge, reversed into pure Go" width="100%">
+  <img src="docs/img/banner.png" alt="aws-waf-full-reverse: the AWS WAF Bot Control challenge, reversed into pure Go" width="100%">
 </p>
 
 <p align="center">
