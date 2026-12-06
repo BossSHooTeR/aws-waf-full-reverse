@@ -1,15 +1,6 @@
-```text
-┌──────────────────────────────────────────────────────────────────────────┐
-│                                                                          │
-│  aws-waf-full-reverse                                                    │
-│  The AWS WAF Bot Control challenge, reversed into pure Go.               │
-│                                                                          │
-│  aws-waf-token    AES-256-GCM    CRC32    SHA256 / scrypt / bandwidth    │
-│                                                                          │
-│  built by @BosSHooTeR                         t.me/MarocainsCracking     │
-│                                                                          │
-└──────────────────────────────────────────────────────────────────────────┘
-```
+<p align="center">
+  <img src="docs/img/banner.png" alt="aws-waf-full-reverse" width="100%">
+</p>
 
 [![ci](https://img.shields.io/badge/ci-GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/BosSHooTeR/aws-waf-full-reverse/actions/workflows/ci.yml) [![go](https://img.shields.io/badge/go-1.22%2B-00ADD8?logo=go&logoColor=white)](go.mod) [![release](https://img.shields.io/badge/release-v1.0.0-8957e5)](https://github.com/BosSHooTeR/aws-waf-full-reverse/releases) [![licence](https://img.shields.io/badge/licence-BSD--3--Clause-blue)](LICENSE) ![dependencies](https://img.shields.io/badge/dependencies-2-brightgreen)
 
@@ -374,6 +365,7 @@ cmd/wafcli/          CLI binary
 source/              synthetic fixtures the tests read
 config/              example caller config
 docs/                usage, protocol, deploy, faq, takedown
+docs/img/            banner used at the top of this page
 .github/workflows/   ci, fuzz smoke, tagged releases
 ```
 
