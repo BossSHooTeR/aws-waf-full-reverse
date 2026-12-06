@@ -1,14 +1,17 @@
-<p align="center">
-  <img src="docs/img/banner.png" alt="aws-waf-full-reverse: the AWS WAF Bot Control challenge, reversed into pure Go" width="100%">
-</p>
+```text
+┌──────────────────────────────────────────────────────────────────────────┐
+│                                                                          │
+│  aws-waf-full-reverse                                                    │
+│  The AWS WAF Bot Control challenge, reversed into pure Go.               │
+│                                                                          │
+│  aws-waf-token    AES-256-GCM    CRC32    SHA256 / scrypt / bandwidth    │
+│                                                                          │
+│  built by @BosSHooTeR                         t.me/MarocainsCracking     │
+│                                                                          │
+└──────────────────────────────────────────────────────────────────────────┘
+```
 
-<p align="center">
-  <a href="https://github.com/BosSHooTeR/aws-waf-full-reverse/actions/workflows/ci.yml"><img src="https://github.com/BosSHooTeR/aws-waf-full-reverse/actions/workflows/ci.yml/badge.svg" alt="ci"></a>
-  <a href="https://github.com/BosSHooTeR/aws-waf-full-reverse/releases/latest"><img src="https://img.shields.io/github/v/release/BosSHooTeR/aws-waf-full-reverse?color=8957e5" alt="release"></a>
-  <a href="go.mod"><img src="https://img.shields.io/github/go-mod/go-version/BosSHooTeR/aws-waf-full-reverse?logo=go&amp;logoColor=white&amp;color=00ADD8" alt="go"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-BSD--3--Clause-blue.svg" alt="licence"></a>
-  <img src="https://img.shields.io/badge/dependencies-2-brightgreen" alt="dependencies">
-</p>
+[![ci](https://img.shields.io/badge/ci-GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/BosSHooTeR/aws-waf-full-reverse/actions/workflows/ci.yml) [![go](https://img.shields.io/badge/go-1.22%2B-00ADD8?logo=go&logoColor=white)](go.mod) [![release](https://img.shields.io/badge/release-v1.0.0-8957e5)](https://github.com/BosSHooTeR/aws-waf-full-reverse/releases) [![licence](https://img.shields.io/badge/licence-BSD--3--Clause-blue)](LICENSE) ![dependencies](https://img.shields.io/badge/dependencies-2-brightgreen)
 
 A pure Go client for the AWS WAF bot-control challenge. Hand it a protected page
 and it hands back the `aws-waf-token` value that page would have earned in a
@@ -371,7 +374,6 @@ cmd/wafcli/          CLI binary
 source/              synthetic fixtures the tests read
 config/              example caller config
 docs/                usage, protocol, deploy, faq, takedown
-docs/img/            banner used at the top of this page
 .github/workflows/   ci, fuzz smoke, tagged releases
 ```
 
