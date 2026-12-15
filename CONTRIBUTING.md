@@ -59,5 +59,5 @@ what breaks if it moves back. Squash on merge, no merge commits.
 
 ## Contact
 
-[@BosSHooTeR](https://t.me/BosSHooTeR) on Telegram, or open an issue.
+[@BossSHooTeR](https://t.me/BossSHooTeR) on Telegram, or open an issue.
 Channel: [MarocainsCracking](https://t.me/MarocainsCracking).

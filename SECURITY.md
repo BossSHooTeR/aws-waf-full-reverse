@@ -33,7 +33,7 @@ from those three functions, that is a real report.
 
 ## Reporting
 
-Open a private advisory on GitHub, or message [@BosSHooTeR](https://t.me/BosSHooTeR)
+Open a private advisory on GitHub, or message [@BossSHooTeR](https://t.me/BossSHooTeR)
 directly on Telegram. Include the input bytes or the fixture and the exact
 command. Please do not open a public issue for a parser bug before there is a fix.
 

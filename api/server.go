@@ -16,7 +16,7 @@ import (
 	"sync/atomic"
 	"time"
 
-	"github.com/BosSHooTeR/aws-waf-full-reverse/waf"
+	"github.com/BossSHooTeR/aws-waf-full-reverse/waf"
 )
 
 // Config is the server configuration. Every field has a working default when
@@ -439,7 +439,7 @@ const indexHTML = `<!doctype html>
 <main>
   <h1>aws-waf-full-reverse</h1>
   <p class="sub">Browser-free AWS WAF challenge solver. Made by
-  <a href="https://t.me/BosSHooTeR" target="_blank" rel="noopener">@BosSHooTeR</a>
+  <a href="https://t.me/BossSHooTeR" target="_blank" rel="noopener">@BossSHooTeR</a>
   &middot; channel
   <a href="https://t.me/MarocainsCracking" target="_blank" rel="noopener">MarocainsCracking</a>.</p>
   <label for="url">Protected page URL</label>

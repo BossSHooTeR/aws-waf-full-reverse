@@ -11,7 +11,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/BosSHooTeR/aws-waf-full-reverse/waf"
+	"github.com/BossSHooTeR/aws-waf-full-reverse/waf"
 )
 
 var version = "dev"

@@ -1,4 +1,4 @@
-module github.com/BosSHooTeR/aws-waf-full-reverse
+module github.com/BossSHooTeR/aws-waf-full-reverse
 
 go 1.22
 

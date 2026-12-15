@@ -87,7 +87,7 @@ list is absent, the page hostname is used.
 | `GET` | `/token` | `x-api-key` when set | token + cookie |
 | `POST` | `/token` | `x-api-key` when set | token + cookie |
 
-Every response carries `X-Powered-By: @BosSHooTeR`, `Cache-Control: no-store`
+Every response carries `X-Powered-By: @BossSHooTeR`, `Cache-Control: no-store`
 and `Server: wafapi`.
 
 `GET` puts the request in the query string, so it is convenient from a shell:
@@ -103,7 +103,7 @@ Query aliases: `url` or `target`, `chal` or `challengeUrl`.
 ```json
 {
   "success": true,
-  "author": "@BosSHooTeR",
+  "author": "@BossSHooTeR",
   "token": "6f1c9d2a…",
   "cookie": "aws-waf-token=6f1c9d2a…",
   "cached": false,
@@ -117,7 +117,7 @@ Query aliases: `url` or `target`, `chal` or `challengeUrl`.
 ```json
 {
   "status": "ok",
-  "author": "@BosSHooTeR",
+  "author": "@BossSHooTeR",
   "version": "1.0.0",
   "uptimeSec": 812,
   "poolSize": 14,
@@ -131,7 +131,7 @@ Query aliases: `url` or `target`, `chal` or `challengeUrl`.
 
 ```json
 {
-  "author": "@BosSHooTeR",
+  "author": "@BossSHooTeR",
   "profiles": [
     {
       "tag": "windows-chrome",
@@ -190,7 +190,7 @@ same IP, or the token host rejects the inputs token on arrival.
 ```json
 {
   "success": true,
-  "author": "@BosSHooTeR",
+  "author": "@BossSHooTeR",
   "token": "6f1c9d2a…",
   "cookie": "aws-waf-token=6f1c9d2a…",
   "domain": "example.com",
@@ -223,7 +223,7 @@ User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) … Chrome/128.0.0.0 …
 ```json
 {
   "success": false,
-  "author": "@BosSHooTeR",
+  "author": "@BossSHooTeR",
   "error": "waf: verify returned status 403: {\"message\":\"Forbidden\"}",
   "code": "upstream_status"
 }
@@ -345,4 +345,4 @@ multipart.
 
 ---
 
-[@BosSHooTeR](https://t.me/BosSHooTeR) &middot; [MarocainsCracking](https://t.me/MarocainsCracking)
+[@BossSHooTeR](https://t.me/BossSHooTeR) &middot; [MarocainsCracking](https://t.me/MarocainsCracking)

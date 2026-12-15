@@ -13,7 +13,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/BosSHooTeR/aws-waf-full-reverse/waf"
+	"github.com/BossSHooTeR/aws-waf-full-reverse/waf"
 )
 
 type solveStub func(context.Context, string, waf.Options) (*waf.Result, error)

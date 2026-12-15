@@ -2,13 +2,13 @@
   <img src="docs/img/banner.png" alt="aws-waf-full-reverse" width="100%">
 </p>
 
-[![ci](https://img.shields.io/badge/ci-GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/BosSHooTeR/aws-waf-full-reverse/actions/workflows/ci.yml) [![go](https://img.shields.io/badge/go-1.22%2B-00ADD8?logo=go&logoColor=white)](go.mod) [![release](https://img.shields.io/badge/release-v1.0.0-8957e5)](https://github.com/BosSHooTeR/aws-waf-full-reverse/releases) [![licence](https://img.shields.io/badge/licence-BSD--3--Clause-blue)](LICENSE) ![dependencies](https://img.shields.io/badge/dependencies-2-brightgreen)
+[![ci](https://img.shields.io/badge/ci-GitHub_Actions-2088FF?logo=githubactions&logoColor=white)](https://github.com/BossSHooTeR/aws-waf-full-reverse/actions/workflows/ci.yml) [![go](https://img.shields.io/badge/go-1.22%2B-00ADD8?logo=go&logoColor=white)](go.mod) [![release](https://img.shields.io/badge/release-v1.0.0-8957e5)](https://github.com/BossSHooTeR/aws-waf-full-reverse/releases) [![licence](https://img.shields.io/badge/licence-BSD--3--Clause-blue)](LICENSE) ![dependencies](https://img.shields.io/badge/dependencies-2-brightgreen)
 
 A pure Go client for the AWS WAF bot-control challenge. Hand it a protected page
 and it hands back the `aws-waf-token` value that page would have earned in a
 browser, without a browser being involved.
 
-**Built by [@BosSHooTeR](https://t.me/BosSHooTeR).** Releases and new reverses are
+**Built by [@BossSHooTeR](https://t.me/BossSHooTeR).** Releases and new reverses are
 posted to [MarocainsCracking](https://t.me/MarocainsCracking).
 
 ---
@@ -103,7 +103,7 @@ matter before anything sits behind traffic.
 Go 1.22 or newer, or Docker, or a prebuilt binary.
 
 ```bash
-git clone https://github.com/BosSHooTeR/aws-waf-full-reverse.git
+git clone https://github.com/BossSHooTeR/aws-waf-full-reverse.git
 cd aws-waf-full-reverse
 go build -o wafcli ./cmd/wafcli
 go build -o wafapi  ./cmd/wafapi
@@ -116,7 +116,7 @@ docker compose up -d --build
 curl -s http://127.0.0.1:8090/health
 ```
 
-From the [releases page](https://github.com/BosSHooTeR/aws-waf-full-reverse/releases/latest)
+From the [releases page](https://github.com/BossSHooTeR/aws-waf-full-reverse/releases/latest)
 you get `wafapi-<os>-<arch>` and `wafcli-<os>-<arch>` for linux and darwin
 `amd64`/`arm64`, and windows `amd64`. Static, `CGO_ENABLED=0`, checksums in
 `SHA256SUMS.txt`. On macOS and Linux `chmod +x` first, and on macOS also
@@ -177,7 +177,7 @@ hash of the proxy.
 | `GET`/`POST` | `/solve` | full result |
 | `GET`/`POST` | `/token` | trimmed to `token`, `cookie`, `reload` |
 
-Every response sets `X-Powered-By: @BosSHooTeR`, `Cache-Control: no-store` and
+Every response sets `X-Powered-By: @BossSHooTeR`, `Cache-Control: no-store` and
 `Server: wafapi`. `GET /solve` accepts the same fields as query parameters that
 the POST body takes, which makes browser tabs useful for a quick check.
 
@@ -198,7 +198,7 @@ skip discovery when you already know them.
 ```json
 {
   "success": true,
-  "author": "@BosSHooTeR",
+  "author": "@BossSHooTeR",
   "token": "6f1c9d2a...",
   "cookie": "aws-waf-token=6f1c9d2a...",
   "domain": "example.com",
@@ -384,7 +384,7 @@ ob2-template/        OpenBullet 2 config template, packs to an .opk
 
 ## Built by
 
-[@BosSHooTeR](https://t.me/BosSHooTeR) on Telegram, for questions, captures and
+[@BossSHooTeR](https://t.me/BossSHooTeR) on Telegram, for questions, captures and
 reports. Releases and new reverses go to
 [MarocainsCracking](https://t.me/MarocainsCracking).
 
@@ -403,4 +403,4 @@ is used only to say what the code interoperates with.
 
 ---
 
-[@BosSHooTeR](https://t.me/BosSHooTeR) &middot; [MarocainsCracking](https://t.me/MarocainsCracking)
+[@BossSHooTeR](https://t.me/BossSHooTeR) &middot; [MarocainsCracking](https://t.me/MarocainsCracking)

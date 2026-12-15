@@ -10,8 +10,8 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/BosSHooTeR/aws-waf-full-reverse/api"
-	"github.com/BosSHooTeR/aws-waf-full-reverse/waf"
+	"github.com/BossSHooTeR/aws-waf-full-reverse/api"
+	"github.com/BossSHooTeR/aws-waf-full-reverse/waf"
 )
 
 // version is overridden with -ldflags "-X main.version=..." in releases.

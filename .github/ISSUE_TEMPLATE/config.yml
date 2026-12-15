@@ -1,11 +1,11 @@
 blank_issues_enabled: false
 contact_links:
   - name: Telegram
-    url: https://t.me/BosSHooTeR
+    url: https://t.me/BossSHooTeR
     about: Direct questions, and the fastest way to reach the author.
   - name: Channel
     url: https://t.me/MarocainsCracking
     about: Releases, new reverses and updates.
   - name: Usage and error codes
-    url: https://github.com/BosSHooTeR/aws-waf-full-reverse/blob/main/docs/USAGE.md
+    url: https://github.com/BossSHooTeR/aws-waf-full-reverse/blob/main/docs/USAGE.md
     about: Read this before filing. Most failures are in the code table.

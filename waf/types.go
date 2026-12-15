@@ -9,11 +9,11 @@ import (
 )
 
 // Author is stamped on every binary, header and response this project emits.
-const Author = "@BosSHooTeR"
+const Author = "@BossSHooTeR"
 
 // AuthorURL is the author's contact. It is the same string the README and the
 // binary banners print, so support goes one place.
-const AuthorURL = "https://t.me/BosSHooTeR"
+const AuthorURL = "https://t.me/BossSHooTeR"
 
 // ChannelURL is the official channel this project is published through.
 const ChannelURL = "https://t.me/MarocainsCracking"

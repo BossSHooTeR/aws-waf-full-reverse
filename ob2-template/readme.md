@@ -36,4 +36,4 @@ The token is bound to the exit that solved it. If the proxy rotates between the
 two calls, the site challenges the second one again and it looks like the config
 is broken. Sticky proxies, or none at all, while you test.
 
-MADE_BY @BosSHooTeR
+MADE_BY @BossSHooTeR

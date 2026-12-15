@@ -33,7 +33,7 @@ CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -trimpath \
 The library is also importable:
 
 ```go
-import "github.com/BosSHooTeR/aws-waf-full-reverse/waf"
+import "github.com/BossSHooTeR/aws-waf-full-reverse/waf"
 
 solver, err := waf.NewSolver(waf.Options{
     Profile: "windows-chrome",
@@ -221,4 +221,4 @@ sha256sum -c SHA256SUMS.txt
 
 ---
 
-[@BosSHooTeR](https://t.me/BosSHooTeR) &middot; [MarocainsCracking](https://t.me/MarocainsCracking)
+[@BossSHooTeR](https://t.me/BossSHooTeR) &middot; [MarocainsCracking](https://t.me/MarocainsCracking)

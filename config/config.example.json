@@ -1,7 +1,7 @@
 {
   "$comment": "Reference caller config. The server reads flags and environment only; this file is for scripts that batch a list of pages.",
-  "author": "@BosSHooTeR",
-  "authorUrl": "https://t.me/BosSHooTeR",
+  "author": "@BossSHooTeR",
+  "authorUrl": "https://t.me/BossSHooTeR",
   "channel": "https://t.me/MarocainsCracking",
   "defaults": {
     "profile": "windows-chrome",

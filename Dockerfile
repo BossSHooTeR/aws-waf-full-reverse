@@ -22,9 +22,9 @@ RUN go build -trimpath \
 FROM alpine:3.20
 LABEL org.opencontainers.image.title="aws-waf-full-reverse" \
       org.opencontainers.image.description="Browser-free AWS WAF challenge solver in Go" \
-      org.opencontainers.image.url="https://t.me/BosSHooTeR" \
-      org.opencontainers.image.source="https://github.com/BosSHooTeR/aws-waf-full-reverse" \
-      org.opencontainers.image.vendor="BosSHooTeR" \
+      org.opencontainers.image.url="https://t.me/BossSHooTeR" \
+      org.opencontainers.image.source="https://github.com/BossSHooTeR/aws-waf-full-reverse" \
+      org.opencontainers.image.vendor="BossSHooTeR" \
       org.opencontainers.image.licenses="BSD-3-Clause"
 RUN apk add --no-cache ca-certificates tzdata \
  && adduser -D -u 10001 app
