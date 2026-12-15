@@ -142,4 +142,4 @@ tests that deliberately use higher costs than this harness does.
 
 ---
 
-[@BossSHooTeR](https://t.me/BossSHooTeR) &middot; [MarocainsCracking](https://t.me/MarocainsCracking)
+[@BosSHooTeR](https://t.me/BosSHooTeR) &middot; [MarocainsCracking](https://t.me/MarocainsCracking)

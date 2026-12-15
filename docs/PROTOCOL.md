@@ -521,4 +521,4 @@ The scrypt vector is the one that catches argument-order bugs: with `N` and
 
 ---
 
-[@BossSHooTeR](https://t.me/BossSHooTeR) &middot; [MarocainsCracking](https://t.me/MarocainsCracking)
+[@BosSHooTeR](https://t.me/BosSHooTeR) &middot; [MarocainsCracking](https://t.me/MarocainsCracking)

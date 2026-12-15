@@ -118,11 +118,11 @@ Mirrors that take a plain git remote and do not care what the code does:
 
 ```bash
 # Codeberg
-git remote add codeberg git@codeberg.org:BossSHooTeR/aws-waf-full-reverse.git
+git remote add codeberg git@codeberg.org:BosSHooTeR/aws-waf-full-reverse.git
 git push codeberg main --tags
 
 # GitLab (import from URL also works, no push needed)
-git remote add gitlab git@gitlab.com:BossSHooTeR/aws-waf-full-reverse.git
+git remote add gitlab git@gitlab.com:BosSHooTeR/aws-waf-full-reverse.git
 git push gitlab main --tags
 ```
 
@@ -155,4 +155,4 @@ go the right way, which is where these things are actually decided.
 
 ---
 
-[@BossSHooTeR](https://t.me/BossSHooTeR) &middot; [MarocainsCracking](https://t.me/MarocainsCracking)
+[@BosSHooTeR](https://t.me/BosSHooTeR) &middot; [MarocainsCracking](https://t.me/MarocainsCracking)

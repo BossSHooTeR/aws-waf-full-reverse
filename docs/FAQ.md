@@ -211,4 +211,4 @@ optimises that back into a resend.
 
 ---
 
-Made by [@BossSHooTeR](https://t.me/BossSHooTeR). Channel: [MarocainsCracking](https://t.me/MarocainsCracking).
+Made by [@BosSHooTeR](https://t.me/BosSHooTeR). Channel: [MarocainsCracking](https://t.me/MarocainsCracking).

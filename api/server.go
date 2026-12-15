@@ -439,7 +439,7 @@ const indexHTML = `<!doctype html>
 <main>
   <h1>aws-waf-full-reverse</h1>
   <p class="sub">Browser-free AWS WAF challenge solver. Made by
-  <a href="https://t.me/BossSHooTeR" target="_blank" rel="noopener">@BossSHooTeR</a>
+  <a href="https://t.me/BosSHooTeR" target="_blank" rel="noopener">@BosSHooTeR</a>
   &middot; channel
   <a href="https://t.me/MarocainsCracking" target="_blank" rel="noopener">MarocainsCracking</a>.</p>
   <label for="url">Protected page URL</label>

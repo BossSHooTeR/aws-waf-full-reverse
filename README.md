@@ -8,7 +8,7 @@ A pure Go client for the AWS WAF bot-control challenge. Hand it a protected page
 and it hands back the `aws-waf-token` value that page would have earned in a
 browser, without a browser being involved.
 
-**Built by [@BossSHooTeR](https://t.me/BossSHooTeR).** Releases and new reverses are
+**Built by [@BosSHooTeR](https://t.me/BosSHooTeR).** Releases and new reverses are
 posted to [MarocainsCracking](https://t.me/MarocainsCracking).
 
 ---
@@ -177,7 +177,7 @@ hash of the proxy.
 | `GET`/`POST` | `/solve` | full result |
 | `GET`/`POST` | `/token` | trimmed to `token`, `cookie`, `reload` |
 
-Every response sets `X-Powered-By: @BossSHooTeR`, `Cache-Control: no-store` and
+Every response sets `X-Powered-By: @BosSHooTeR`, `Cache-Control: no-store` and
 `Server: wafapi`. `GET /solve` accepts the same fields as query parameters that
 the POST body takes, which makes browser tabs useful for a quick check.
 
@@ -198,7 +198,7 @@ skip discovery when you already know them.
 ```json
 {
   "success": true,
-  "author": "@BossSHooTeR",
+  "author": "@BosSHooTeR",
   "token": "6f1c9d2a...",
   "cookie": "aws-waf-token=6f1c9d2a...",
   "domain": "example.com",
@@ -384,7 +384,7 @@ ob2-template/        OpenBullet 2 config, one .loli file
 
 ## Built by
 
-[@BossSHooTeR](https://t.me/BossSHooTeR) on Telegram, for questions, captures and
+[@BosSHooTeR](https://t.me/BosSHooTeR) on Telegram, for questions, captures and
 reports. Releases and new reverses go to
 [MarocainsCracking](https://t.me/MarocainsCracking).
 
@@ -403,4 +403,4 @@ is used only to say what the code interoperates with.
 
 ---
 
-[@BossSHooTeR](https://t.me/BossSHooTeR) &middot; [MarocainsCracking](https://t.me/MarocainsCracking)
+[@BosSHooTeR](https://t.me/BosSHooTeR) &middot; [MarocainsCracking](https://t.me/MarocainsCracking)

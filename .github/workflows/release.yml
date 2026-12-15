@@ -66,9 +66,9 @@ jobs:
           files: dist/*
           generate_release_notes: true
           body: |
-            Built by @BossSHooTeR.
+            Built by @BosSHooTeR.
 
-            - Telegram: https://t.me/BossSHooTeR
+            - Telegram: https://t.me/BosSHooTeR
             - Official channel: https://t.me/MarocainsCracking
 
             Binaries are static (`CGO_ENABLED=0`). Verify against `SHA256SUMS.txt`.
