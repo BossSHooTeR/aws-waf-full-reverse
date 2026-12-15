@@ -366,7 +366,7 @@ source/              synthetic fixtures the tests read
 config/              example caller config
 docs/                usage, protocol, deploy, faq, takedown
 docs/img/            banner used at the top of this page
-ob2-template/        OpenBullet 2 config template, packs to an .opk
+ob2-template/        OpenBullet 2 config, one .loli file
 .github/workflows/   ci, fuzz smoke, tagged releases
 ```
 
@@ -380,7 +380,7 @@ ob2-template/        OpenBullet 2 config template, packs to an .opk
 | [docs/FAKE-WAF.md](docs/FAKE-WAF.md) | the test harness, and how to extend it |
 | [docs/TAKEDOWN.md](docs/TAKEDOWN.md) | what gets a repository like this removed, and how to keep a bundle |
 | [docs/FAQ.md](docs/FAQ.md) | longer answers, plus the three bugs that cost the most time |
-| [ob2-template/readme.md](ob2-template/readme.md) | OpenBullet 2 starting config that calls the local `wafapi` for the token |
+| [ob2-template/script.loli](ob2-template/script.loli) | OpenBullet 2 config: solver call, cookie cut, request |
 
 ## Built by
 
