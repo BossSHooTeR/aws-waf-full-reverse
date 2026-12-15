@@ -19,7 +19,7 @@ RUN go build -trimpath \
         -o /out/wafcli ./cmd/wafcli
 
 # Run stage: CA roots for the TLS legs, tzdata for logs, nothing else.
-FROM alpine:3.20
+FROM alpine:3.25
 LABEL org.opencontainers.image.title="aws-waf-full-reverse" \
       org.opencontainers.image.description="Browser-free AWS WAF challenge solver in Go" \
       org.opencontainers.image.url="https://t.me/BosSHooTeR" \
