@@ -1,0 +1,47 @@
+BLOCK:ConstantString
+  value = "example.com"
+  => VAR @host
+ENDBLOCK
+
+BLOCK:ConstantString
+  value = "windows-chrome"
+  => VAR @device
+ENDBLOCK
+
+BLOCK:ConstantString
+  value = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36"
+  => VAR @ua
+ENDBLOCK
+
+data.UseProxy = false;
+
+BLOCK:HttpRequest
+  url = "http://127.0.0.1:8111/solve"
+  method = POST
+  httpLibrary = SystemNet
+  timeoutMilliseconds = 60000
+  customHeaders = ${("Content-Type", "application/json"), ("Accept", "application/json")}
+  TYPE:STANDARD
+  $"{\"url\":\"https://<host>/\",\"profile\":\"<device>\",\"rounds\":2}"
+  "application/json"
+ENDBLOCK
+
+BLOCK:Parse
+  input = @data.SOURCE
+  jToken = "cookie"
+  MODE:Json
+  SAFE
+  => VAR @wafCookie
+ENDBLOCK
+
+data.UseProxy = true;
+
+BLOCK:HttpRequest
+  url = $"https://<host>/"
+  httpLibrary = SystemNet
+  timeoutMilliseconds = 30000
+  customHeaders = ${("Cookie", @wafCookie), ("User-Agent", @ua), ("Accept", "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8"), ("Accept-Language", "en-US,en;q=0.9")}
+  TYPE:STANDARD
+  $""
+  "text/html"
+ENDBLOCK

@@ -1,0 +1,26 @@
+# aws-waf-full-reverse: one service, no state.
+#   docker compose up -d --build
+#   curl -s http://127.0.0.1:8090/health
+services:
+  wafapi:
+    build:
+      context: .
+      args:
+        VERSION: ${VERSION:-dev}
+    image: aws-waf-full-reverse:${VERSION:-dev}
+    restart: unless-stopped
+    read_only: true
+    tmpfs: ["/tmp:size=64m"]
+    cap_drop: [ALL]
+    security_opt: ["no-new-privileges:true"]
+    environment:
+      WAF_ADDR: 0.0.0.0:8090
+      WAF_API_KEY: ${WAF_API_KEY:-}
+      WAF_PROXY: ${WAF_PROXY:-}
+      WAF_TIMEOUT: ${WAF_TIMEOUT:-25s}
+      WAF_ROUNDS: ${WAF_ROUNDS:-2}
+      WAF_WORKERS: ${WAF_WORKERS:-0}
+      WAF_POOL_TTL: ${WAF_POOL_TTL:-5m}
+      WAF_MAX_INFLIGHT: ${WAF_MAX_INFLIGHT:-32}
+    ports:
+      - "127.0.0.1:8090:8090"

@@ -1,0 +1,32 @@
+{
+  "challenge": {
+    "input": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJjaGFsbGVuZ2VfaWQiOiJkZW1vIiwicm5kIjoiYThmM2MxIn0.demo"
+  },
+  "solution": "16",
+  "signals": [
+    {
+      "name": "Zoey",
+      "value": {
+        "Present": "ABEiM0RVZneImaq7::e01202e62df128e727df29a26580da39::10e2afb691037be6201a754f7b782df6968b1510d229b7e7939d"
+      }
+    }
+  ],
+  "checksum": "D80941D1",
+  "existing_token": null,
+  "client": "Browser",
+  "domain": "example.com",
+  "metrics": [
+    { "name": "2", "value": 1.7, "unit": "2" },
+    { "name": "100", "value": 1.2, "unit": "2" },
+    { "name": "111", "value": 143.6, "unit": "2" },
+    { "name": "7", "value": 0, "unit": "4" },
+    { "name": "8", "value": 1, "unit": "4" }
+  ],
+  "goku_props": {
+    "key": "6f71a512b1e035eaab53d8be73120d3fb68a0ca346b9560aab3e5cdf753d5e98",
+    "iv": "00112233445566778899aabb",
+    "context": "eyJ2ZXJzaW9uIjoiMi40LjAiLCJjaGFsbGVuZ2UiOiJkZW1vIiwicm5kIjoiYThmMyJ9",
+    "rnd": "a8f3c1",
+    "challenge": "demo"
+  }
+}

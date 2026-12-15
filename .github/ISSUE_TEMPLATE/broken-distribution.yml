@@ -1,0 +1,79 @@
+name: Broken distribution
+description: A site that returns no token, or a token that is refused.
+title: "[waf] "
+labels: ["upstream"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Redact the token and the host before pasting anything. The first 200
+        bytes of the failing body are already in the error, which is usually
+        enough.
+
+  - type: input
+    id: challenge-type
+    attributes:
+      label: challenge_type
+      description: The exact string from the /inputs response, or from the unsupported_pow error.
+      placeholder: SHA256, or h7b0c470f0cfe...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: failing-leg
+    attributes:
+      label: Which leg failed
+      options:
+        - discovery (page fetch or no challenge found)
+        - inputs
+        - verify
+        - mp_verify
+        - token missing though verify returned 2xx
+        - solved, but the protected request is still challenged
+    validations:
+      required: true
+
+  - type: input
+    id: status
+    attributes:
+      label: HTTP status of the failing leg
+      placeholder: "403"
+    validations:
+      required: true
+
+  - type: textarea
+    id: body
+    attributes:
+      label: Response body, first 200 bytes, redacted
+      render: text
+    validations:
+      required: false
+
+  - type: input
+    id: region
+    attributes:
+      label: Region in the token host or the page
+      placeholder: eu-central-1
+    validations:
+      required: false
+
+  - type: textarea
+    id: command
+    attributes:
+      label: Command or request that reproduces it
+      description: Flags are useful; proxy credentials, the host and any token are not.
+      render: shell
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I ran with `-rounds 1` to rule out the second round.
+          required: false
+        - label: I read the error code table in docs/USAGE.md.
+          required: false
+        - label: This is not a site I neither own nor have permission to test.
+          required: true
